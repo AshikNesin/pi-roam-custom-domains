@@ -1,0 +1,42 @@
+// The texts people read.
+import { domainsPlugin } from "./plugin.ts";
+
+export const messages = domainsPlugin.messages({
+	en: {
+		kindTitle: "Custom Domains",
+		tickRead: "Read",
+		tickEdit: "Edit",
+		door: "By domain",
+		nothing: "No app to open for this domain.",
+		help: "Each domain opens its own app. Links to a session or a specific app still open what they name.",
+		routing: "Open apps by domain",
+		routingOn: (app: string) => `On for everyone on this Pi. Turning it off makes ${app} the Start app again.`,
+		routingOff: "Off: every domain opens the Start app.",
+		ownersOnly: "Only an owner can change this.",
+		domains: "Domains",
+		none: "None yet.",
+		here: "This page",
+		opens: (host: string) => `App for ${host}`,
+		missing: "Not installed",
+		missingLine: (app: string) =>
+			`${app} isn't installed or is off, so this opens the same app as every other domain.`,
+		refused: "Not in Public address, so Pi refuses it.",
+		allow: "Allow",
+		remove: (host: string) => `Remove ${host}`,
+		removeTitle: (host: string) => `Remove ${host}?`,
+		removeText: "It opens the same app as every other domain from then on. It stays in Public address.",
+		removeAct: "Remove",
+		addTitle: "Add a domain",
+		domain: "Domain",
+		app: "Opens",
+		chooseApp: "Choose an app",
+		add: "Add",
+		addLine: "Adding it here also adds it to Public address. DNS and HTTPS are your proxy's.",
+		fallback: "Every other domain opens",
+		notHost: "Not a domain: letters, digits, dots and dashes, and a port after a colon (example.com:8443).",
+		already: "Already in the list.",
+		tooMany: "At most 32 domains.",
+		notDoor: "Pick the app people should land on.",
+		noAddress: "You need Edit on Public address to add a domain.",
+	},
+});

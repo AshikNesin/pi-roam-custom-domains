@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "io.nesin.custom-domains",
+	"version": "0.2.0",
+	"title": "Custom Domains",
+	"description": "Opens a different app for each domain this Pi answers on.",
+	"icon": "public",
+	"requires": ["pi.public-address", "pi.home"]
+}
